@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison — Italian Kitchen &amp; Café on Tipu Sultan Road, Karachi</title>
+<meta name="description" content="Maison is an Italian-vibe restaurant and café at The Habit, Tipu Sultan Road, Karachi. Sunset Pasta, Honey Heat Pizza, house desserts and coffee under a faux Italian streetscape. Dine-in, takeout and delivery. Open daily until midnight.">
+<meta name="theme-color" content="#2a3325">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Maison — Italian Kitchen &amp; Café, Karachi">
+<meta property="og:description" content="A little Italian street in the middle of Karachi. Pasta, pizza, dolci and coffee at The Habit, Tipu Sultan Road.">
+<meta property="og:image" content="images/hero-interior.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b1a16;
+    --ink-soft:#4a463d;
+    --cream:#f6f1e6;
+    --paper:#fffdf8;
+    --olive:#3d4a35;
+    --olive-deep:#2a3325;
+    --olive-soft:#5c6b4f;
+    --gold:#b08d4f;
+    --gold-light:#d8bd8a;
+    --terracotta:#a8543a;
+    --line:rgba(27,26,22,.14);
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --sans:"Karla","Helvetica Neue",Arial,sans-serif;
+    --max:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-family:var(--sans);font-size:11.5px;font-weight:700;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--gold);
+    margin:0 0 18px;
+  }
+  .eyebrow--dark{color:var(--olive-soft)}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--olive-deep);color:#fff;
+    padding:12px 20px;z-index:200;border-radius:0 0 6px 0;
+  }
+  .skip:focus{left:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,253,248,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    max-width:var(--max);margin:0 auto;padding:0 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;
+    height:76px;
+  }
+  .brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+  .brand-name{
+    font-family:var(--serif);font-size:27px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--olive-deep);
+  }
+  .brand-sub{
+    font-size:9px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--gold);margin-top:5px;font-weight:700;
+  }
+  .nav{display:flex;align-items:center;gap:30px}
+  .nav a{
+    text-decoration:none;font-size:13.5px;font-weight:500;letter-spacing:.06em;
+    color:var(--ink-soft);padding:6px 0;border-bottom:1px solid transparent;
+    transition:color .18s,border-color .18s;
+  }
+  .nav a:hover,.nav a:focus-visible{color:var(--olive-deep);border-bottom-color:var(--gold)}
+  .header-cta{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--olive-deep);color:#fff;text-decoration:none;
+    font-size:13px;font-weight:600;letter-spacing:.05em;
+    padding:12px 20px;border-radius:2px;white-space:nowrap;
+    transition:background .18s;
+  }
+  .header-cta:hover,.header-cta:focus-visible{background:var(--olive)}
+  .header-cta svg{width:14px;height:14px;flex:none}
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:2px;
+    width:44px;height:44px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:18px;height:1.5px;background:var(--olive-deep);position:relative}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--olive-deep);
+  }
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(20,24,16,.42) 0%,rgba(20,24,16,.30) 38%,rgba(20,24,16,.86) 100%);
+  }
+  .hero-inner{position:relative;z-index:2;width:100%;max-width:var(--max);margin:0 auto;padding:0 28px 64px}
+  .hero-eyebrow{
+    font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--gold-light);margin:0 0 20px;
+  }
+  .hero h1{
+    font-size:clamp(58px,10vw,124px);color:#fff;font-weight:500;
+    letter-spacing:.06em;text-transform:uppercase;line-height:.92;margin:0 0 6px;
+  }
+  .hero-tag{
+    font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.6vw,30px);
+    color:rgba(255,255,255,.94);margin:0 0 30px;max-width:22ch;
+  }
+  .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-bottom:34px}
+  .hero-rating{display:flex;align-items:center;gap:10px;color:#fff;font-size:14.5px;font-weight:600}
+  .stars{display:inline-flex;gap:2px}
+  .stars svg{width:15px;height:15px;fill:var(--gold-light)}
+  .hero-rating span{color:rgba(255,255,255,.72);font-weight:400}
+  .hero-dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.4)}
+  .hero-hours{color:rgba(255,255,255,.9);font-size:14.5px;display:flex;align-items:center;gap:8px}
+  .hero-hours svg{width:15px;height:15px;stroke:var(--gold-light);fill:none;stroke-width:1.6}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    font-size:13.5px;font-weight:600;letter-spacing:.06em;
+    padding:15px 28px;border-radius:2px;border:1px solid transparent;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .btn svg{width:15px;height:15px;flex:none}
+  .btn--solid{background:var(--gold);color:#1b1a16}
+  .btn--solid:hover,.btn--solid:focus-visible{background:var(--gold-light)}
+  .btn--ghost{border-color:rgba(255,255,255,.5);color:#fff}
+  .btn--ghost:hover,.btn--ghost:focus-visible{background:rgba(255,255,255,.12);border-color:#fff}
+  .btn--dark{background:var(--olive-deep);color:#fff}
+  .btn--dark:hover,.btn--dark:focus-visible{background:var(--olive)}
+  .btn--outline{border-color:var(--olive-deep);color:var(--olive-deep)}
+  .btn--outline:hover,.btn--outline:focus-visible{background:var(--olive-deep);color:#fff}
+
+  /* ---------- facts strip ---------- */
+  .facts{background:var(--olive-deep);color:#fff}
+  .facts-grid{
+    max-width:var(--max);margin:0 auto;padding:0 28px;
+    display:grid;grid-template-columns:repeat(4,1fr);
+  }
+  .fact{padding:30px 26px 30px 0;border-right:1px solid rgba(255,255,255,.13)}
+  .fact:last-child{border-right:0}
+  .fact-label{
+    font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold-light);font-weight:700;margin:0 0 9px;
+  }
+  .fact-value{font-family:var(--serif);font-size:21px;line-height:1.3;margin:0;color:#fff}
+  .fact-value small{display:block;font-family:var(--sans);font-size:12.5px;color:rgba(255,255,255,.62);margin-top:4px;letter-spacing:.02em}
+
+  /* ---------- sections ---------- */
+  .section{padding:104px 0}
+  .section--cream{background:var(--cream)}
+  .section--tight{padding:84px 0}
+  .section-head{max-width:660px;margin-bottom:56px}
+  .section-head h2{font-size:clamp(34px,4.6vw,52px);color:var(--olive-deep);margin:0 0 18px}
+  .section-head p{color:var(--ink-soft);font-size:16.5px;margin:0}
+  .section-head--center{margin-left:auto;margin-right:auto;text-align:center}
+
+  /* ---------- story ---------- */
+  .story{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+  .story-media{position:relative}
+  .story-media img{width:100%;height:560px;object-fit:cover;border-radius:2px}
+  .story-media::before{
+    content:"";position:absolute;inset:18px -18px -18px 18px;
+    border:1px solid var(--gold);border-radius:2px;z-index:-1;
+  }
+  .story-body h2{font-size:clamp(34px,4.4vw,50px);color:var(--olive-deep);margin:0 0 24px}
+  .story-body p{color:var(--ink-soft);margin:0 0 20px;font-size:16.5px}
+  .story-body p:last-of-type{margin-bottom:0}
+  .story-body .lead{
+    font-family:var(--serif);font-size:22px;line-height:1.55;color:var(--olive-deep);
+    font-style:italic;margin-bottom:26px;
+  }
+  .story-sign{
+    margin-top:34px;padding-top:26px;border-top:1px solid var(--line);
+    display:flex;align-items:center;gap:16px;
+  }
+  .story-sign .mark{
+    font-family:var(--serif);font-size:30px;color:var(--gold);line-height:1;
+  }
+  .story-sign p{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+
+  /* ---------- menu ---------- */
+  .menu-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:44px}
+  .menu-top .section-head{margin-bottom:0}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:52px;border-bottom:1px solid var(--line);padding-bottom:0}
+  .tab{
+    appearance:none;background:none;border:0;border-bottom:2px solid transparent;
+    font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--ink-soft);cursor:pointer;
+    padding:14px 18px;margin-bottom:-1px;transition:color .18s,border-color .18s;
+  }
+  .tab:hover{color:var(--olive-deep)}
+  .tab[aria-selected="true"]{color:var(--olive-deep);border-bottom-color:var(--gold)}
+  .tab:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+  .panel[hidden]{display:none}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+  .menu-group{margin-bottom:44px}
+  .menu-group h3{
+    font-size:15px;font-family:var(--sans);font-weight:700;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--gold);margin:0 0 6px;
+  }
+  .menu-group .group-note{font-size:13.5px;color:var(--ink-soft);margin:0 0 20px;font-style:italic}
+  .dish{display:flex;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px dotted rgba(27,26,22,.2)}
+  .dish:last-child{border-bottom:0}
+  .dish-main{flex:1;min-width:0}
+  .dish-name{font-family:var(--serif);font-size:20px;color:var(--ink);line-height:1.3;margin:0}
+  .dish-desc{font-size:13.5px;color:var(--ink-soft);margin:3px 0 0;line-height:1.5}
+  .dish-price{
+    font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--olive-deep);
+    white-space:nowrap;letter-spacing:.02em;
+  }
+  .dish-price .alt{color:var(--ink-soft);font-weight:400;font-size:13px}
+  .menu-note{
+    margin-top:8px;padding:22px 26px;background:var(--cream);border-left:2px solid var(--gold);
+    font-size:14px;color:var(--ink-soft);border-radius:0 2px 2px 0;
+  }
+  .menu-note strong{color:var(--olive-deep)}
+  .popular{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    background:var(--olive-deep);color:#fff;font-size:12px;font-weight:600;
+    letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:100px;
+  }
+  .pill svg{width:12px;height:12px;fill:var(--gold-light)}
+
+  /* ---------- gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+  .gallery figure{margin:0;position:relative;overflow:hidden;border-radius:2px;background:var(--cream)}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;
+    background:linear-gradient(180deg,transparent,rgba(20,24,16,.82));
+    color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
+  }
+  .g-tall{grid-row:span 2}
+  .g-wide{grid-column:span 2}
+
+  /* ---------- reviews ---------- */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .review{
+    background:var(--paper);border:1px solid var(--line);border-radius:2px;
+    padding:34px 30px;display:flex;flex-direction:column;
+  }
+  .review .stars{margin-bottom:18px}
+  .review .stars svg{fill:var(--gold);width:14px;height:14px}
+  .review blockquote{
+    margin:0 0 24px;font-family:var(--serif);font-size:19px;line-height:1.6;
+    color:var(--ink);flex:1;
+  }
+  .review-by{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;background:var(--olive);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:16px;font-weight:600;flex:none;
+  }
+  .review-by p{margin:0;font-size:13.5px;font-weight:600;color:var(--olive-deep);line-height:1.35}
+  .review-by p span{display:block;font-weight:400;color:var(--ink-soft);font-size:12px;margin-top:2px}
+  .visitor-note{
+    margin-top:34px;background:var(--olive-deep);color:#fff;border-radius:2px;
+    padding:40px 44px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;
+  }
+  .visitor-note .quote-mark{font-family:var(--serif);font-size:76px;line-height:.7;color:var(--gold);margin:0}
+  .visitor-note p{margin:0;font-family:var(--serif);font-size:20px;line-height:1.6;color:rgba(255,255,255,.95)}
+  .visitor-note small{
+    display:block;margin-top:12px;font-family:var(--sans);font-size:11.5px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--gold-light);font-weight:700;
+  }
+
+  /* ---------- visit ---------- */
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .visit h2{font-size:clamp(34px,4.4vw,50px);color:var(--olive-deep);margin:0 0 20px}
+  .visit-intro{color:var(--ink-soft);margin:0 0 36px;font-size:16.5px}
+  .info-block{margin-bottom:30px}
+  .info-block h3{
+    font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--gold);margin:0 0 10px;
+  }
+  .info-block p{margin:0;font-size:16px;color:var(--ink);line-height:1.65}
+  .info-block p + p{margin-top:4px}
+  .info-block a{color:var(--olive-deep);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px}
+  .info-block a:hover{color:var(--gold)}
+  .info-block .muted{color:var(--ink-soft);font-size:14px}
+  .hours-table{width:100%;border-collapse:collapse;font-size:15px;margin-top:4px}
+  .hours-table th,.hours-table td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400}
+  .hours-table th{color:var(--ink-soft);font-size:14px}
+  .hours-table td{text-align:right;color:var(--ink);font-weight:600}
+  .hours-table tr.today th,.hours-table tr.today td{color:var(--olive-deep)}
+  .today-badge{
+    display:inline-block;margin-left:8px;background:var(--gold);color:#1b1a16;
+    font-size:9.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    padding:2px 7px;border-radius:100px;vertical-align:middle;
+  }
+  .services{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .service{
+    font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--olive-deep);
+    border:1px solid var(--line);border-radius:100px;padding:6px 14px;background:var(--paper);
+  }
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .map-card{border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--cream)}
+  .map-card iframe{display:block;width:100%;height:420px;border:0}
+  .map-foot{
+    padding:18px 22px;display:flex;flex-wrap:wrap;align-items:center;
+    justify-content:space-between;gap:12px;background:var(--paper);border-top:1px solid var(--line);
+  }
+  .map-foot p{margin:0;font-size:13px;color:var(--ink-soft)}
+  .map-foot a{font-size:13px;font-weight:600;color:var(--olive-deep);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  .map-foot a:hover{color:var(--gold)}
+  .map-foot svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.8}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--olive-deep);color:rgba(255,255,255,.72);padding:64px 0 34px}
+  .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .footer-brand .brand-name{color:#fff;font-size:24px}
+  .footer-brand p{margin:16px 0 0;font-size:14px;line-height:1.7;max-width:34ch;color:rgba(255,255,255,.66)}
+  .footer-col h4{
+    font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--gold-light);margin:0 0 16px;
+  }
+  .footer-col p,.footer-col a{font-size:14px;color:rgba(255,255,255,.72);text-decoration:none;margin:0 0 8px;display:block;line-height:1.6}
+  .footer-col a:hover{color:#fff}
+  .footer-bottom{
+    padding-top:26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
+    font-size:12.5px;color:rgba(255,255,255,.5);
+  }
+  .footer-bottom p{margin:0}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .story{grid-template-columns:1fr;gap:48px}
+    .story-media img{height:420px}
+    .story-media::before{display:none}
+    .menu-grid{grid-template-columns:1fr;gap:0}
+    .visit{grid-template-columns:1fr;gap:44px}
+    .reviews{grid-template-columns:1fr;gap:18px}
+    .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+    .g-wide{grid-column:span 2}
+    .footer-top{grid-template-columns:1fr 1fr;gap:36px}
+  }
+  @media (max-width:860px){
+    .nav{display:none}
+    .header-cta{display:none}
+    .burger{display:flex}
+    .nav.open{
+      display:flex;flex-direction:column;align-items:flex-start;gap:0;
+      position:absolute;top:76px;left:0;right:0;background:var(--paper);
+      border-bottom:1px solid var(--line);padding:8px 28px 20px;
+    }
+    .nav.open a{width:100%;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+    .facts-grid{grid-template-columns:1fr 1fr}
+    .fact{border-right:0;border-bottom:1px solid rgba(255,255,255,.13);padding:24px 20px 24px 0}
+    .fact:nth-child(odd){border-right:1px solid rgba(255,255,255,.13)}
+    .fact:nth-last-child(-n+2){border-bottom:0}
+    .section{padding:72px 0}
+    .visitor-note{grid-template-columns:1fr;gap:14px;padding:32px 28px}
+    .visitor-note .quote-mark{font-size:52px}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .wrap,.header-inner,.facts-grid,.hero-inner{padding-left:20px;padding-right:20px}
+    .hero{min-height:78vh}
+    .hero-inner{padding-bottom:44px}
+    .hero-actions .btn{width:100%;justify-content:center}
+    .gallery{grid-template-columns:1fr;grid-auto-rows:240px}
+    .g-wide,.g-tall{grid-column:auto;grid-row:auto}
+    .tabs{flex-wrap:wrap;gap:0 2px}
+    .tab{padding:12px 9px;font-size:10.5px;letter-spacing:.05em;white-space:nowrap}
+    .footer-top{grid-template-columns:1fr}
+    .map-card iframe{height:320px}
+    .menu-note{padding:18px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .gallery figure:hover img{transform:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Maison — home">
+      <span class="brand-name">Maison</span>
+      <span class="brand-sub">Restaurant &amp; Café</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">The room</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="header-cta" href="tel:+923093769109">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      +92 309 3769109
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <img class="hero-img" src="images/hero-interior.jpg" alt="The dining room at Maison — a faux Italian street with balconies, greenery and globe chandeliers" fetchpriority="high">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Italian kitchen &amp; café · Tipu Sultan Road, Karachi</p>
+      <h1>Maison</h1>
+      <p class="hero-tag">A little Italian street, in the middle of Karachi.</p>
+      <div class="hero-meta">
+        <div class="hero-rating">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          </span>
+          4.6 <span>· 933 Google reviews</span>
+        </div>
+        <span class="hero-dot" aria-hidden="true"></span>
+        <div class="hero-hours">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          Open daily · closes 12 AM
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--solid" href="#menu">See the menu</a>
+        <a class="btn btn--ghost" href="#visit">Find us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <div class="facts-grid">
+      <div class="fact">
+        <p class="fact-label">Rating</p>
+        <p class="fact-value">4.6 / 5<small>933 Google reviews</small></p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Price range</p>
+        <p class="fact-value">Rs 1,000–7,000<small>per person · 346 reported</small></p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Service</p>
+        <p class="fact-value">Dine-in<small>Takeout &amp; delivery too</small></p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Hours</p>
+        <p class="fact-value">Until 12 AM<small>Open every day</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="story">
+        <div class="story-media">
+          <img src="images/atrium.jpg" alt="Maison's double-height atrium: white brick walls, small balconies with trailing plants, and the word MAISON spelled vertically on an arched wall panel" loading="lazy">
+        </div>
+        <div class="story-body">
+          <p class="eyebrow eyebrow--dark">Our story</p>
+          <h2>Built to feel like somewhere else</h2>
+          <p class="lead">Walk in off Tipu Sultan Road and the city falls away. You are standing in a narrow Italian street — balconies overhead, plants spilling over the railings, a sign that says <em>buon appetito</em>.</p>
+          <p>Maison opened in spring 2020 with a simple idea: give Karachi a room that feels like a holiday. The walls are painted as building facades, complete with shuttered windows and wrought-iron balconies. Above the tables, vintage globe chandeliers hang from exposed beams, and a translucent roof pours daylight down the middle of the atrium all afternoon.</p>
+          <p>The kitchen leans Italian — pasta in creamy, slow-simmered sauces, stone-baked pizza with a blistered crust, chicken under a blanket of parmesan cream. The pastry counter is where the house really shows off: Basque cheesecake with a burnt top, espresso panna cotta, a chocolate ganache tart in a crisp shell.</p>
+          <p>Guests keep coming back for the same three things — the setting, the serving sizes, and staff who notice you. It is a place for a long dinner, a quiet coffee in the afternoon, or a table of friends who order too much and finish it anyway.</p>
+          <div class="story-sign">
+            <span class="mark" aria-hidden="true">M</span>
+            <p>Est. spring 2020 · The Habit, Tipu Sultan Road</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="menu">
+    <div class="wrap">
+      <div class="menu-top">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--dark">The menu</p>
+          <h2>What comes out of the kitchen</h2>
+          <p>Italian plates, a pastry counter and a full coffee bar. Prices below are from the house menu, in Pakistani rupees.</p>
+        </div>
+        <div class="popular" aria-label="Popular dishes">
+          <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Sunset Pasta</span>
+          <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Honey Heat Pizza</span>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Menu sections">
+        <button class="tab" role="tab" id="tab-kitchen" aria-controls="panel-kitchen" aria-selected="true">From the kitchen</button>
+        <button class="tab" role="tab" id="tab-dolci" aria-controls="panel-dolci" aria-selected="false" tabindex="-1">Dolci</button>
+        <button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="false" tabindex="-1">Coffee &amp; frappés</button>
+        <button class="tab" role="tab" id="tab-coolers" aria-controls="panel-coolers" aria-selected="false" tabindex="-1">Shakes &amp; coolers</button>
+      </div>
+
+      <div class="panel" id="panel-kitchen" role="tabpanel" aria-labelledby="tab-kitchen" tabindex="0">
+        <div class="menu-grid">
+          <div>
+            <div class="menu-group">
+              <h3>Pasta</h3>
+              <p class="group-note">The house favourite, and the one guests name in their reviews.</p>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Sunset Pasta</p>
+                  <p class="dish-desc">The signature plate — creamy tomato sauce, grilled chicken, a scatter of herbs and garlic bread on the side.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Cajun Pasta</p>
+                  <p class="dish-desc">Penne in a smoky Cajun cream, finished with parmesan.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+            </div>
+            <div class="menu-group">
+              <h3>Pizza</h3>
+              <p class="group-note">Stone-baked, blistered crust, cut into slices to share.</p>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Honey Heat Pizza</p>
+                  <p class="dish-desc">The other name that keeps coming up — sweet heat over melted cheese and a charred edge.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Pepperoni Pizza</p>
+                  <p class="dish-desc">Classic pepperoni, generous cheese, herbs.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="menu-group">
+              <h3>Mains &amp; grills</h3>
+              <p class="group-note">Served with fries or mash, vegetables and a house sauce.</p>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Parmesan Chicken</p>
+                  <p class="dish-desc">Breaded cutlets under a thick parmesan cream, with fries and slaw.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Grilled chicken &amp; mash</p>
+                  <p class="dish-desc">Pan-seared chicken with a creamy orange sauce, roasted broccoli and peppers, mashed potato.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Club sandwich</p>
+                  <p class="dish-desc">Triple-decker with fries and a small slaw.</p>
+                </div>
+                <span class="dish-price">Ask</span>
+              </div>
+            </div>
+            <div class="menu-note">
+              <strong>On kitchen prices:</strong> the house publishes prices for the pastry counter and the bar, but not for the kitchen plates. Your server confirms them at the table — expect the range most guests report, <strong>Rs 1,000–7,000 per person</strong>.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-dolci" role="tabpanel" aria-labelledby="tab-dolci" tabindex="0" hidden>
+        <div class="menu-grid">
+          <div>
+            <div class="menu-group">
+              <h3>Dolci</h3>
+              <p class="group-note">Made in house, from the pastry counter.</p>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">No Bake Cheesecake</p>
+                  <p class="dish-desc">Strawberry-hide cheesecake on a buttery biscuit base.</p>
+                </div>
+                <span class="dish-price">1,025</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Espresso Panna Cotta</p>
+                  <p class="dish-desc">Espresso-infused sponge with mascarpone and cocoa.</p>
+                </div>
+                <span class="dish-price">950</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Lotus Panna Cotta</p>
+                  <p class="dish-desc">Vanilla panna cotta layered with crushed lotus biscuit.</p>
+                </div>
+                <span class="dish-price">950</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Basque Cheesecake</p>
+                  <p class="dish-desc">Burnt top, soft and creamy in the centre.</p>
+                </div>
+                <span class="dish-price">1,050</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="menu-group">
+              <h3>&nbsp;</h3>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Lotus Cheese Cake</p>
+                  <p class="dish-desc">Crusty cheesecake with a smooth lotus base, lotus crumble and a drizzle.</p>
+                </div>
+                <span class="dish-price">1,050</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">Chocolate Ganache Tart</p>
+                  <p class="dish-desc">Dark chocolate ganache in a crispy pastry shell.</p>
+                </div>
+                <span class="dish-price">1,150</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main">
+                  <p class="dish-name">London Cake</p>
+                  <p class="dish-desc">Layered chocolate cake with a custom mocha cream.</p>
+                </div>
+                <span class="dish-price">1,150</span>
+              </div>
+            </div>
+            <div class="menu-group">
+              <h3>Ice cream</h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Belgian Chocolate</p></div>
+                <span class="dish-price">300</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Lotus</p></div>
+                <span class="dish-price">300</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Strawberry Cheesecake</p></div>
+                <span class="dish-price">350</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee" tabindex="0" hidden>
+        <div class="menu-grid">
+          <div>
+            <div class="menu-group">
+              <h3>Coffee <span style="color:var(--ink-soft);font-weight:400;letter-spacing:0;text-transform:none;font-size:13px">— hot / iced</span></h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Americano</p></div>
+                <span class="dish-price">550 <span class="alt">/ —</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Café Latte</p></div>
+                <span class="dish-price">700 <span class="alt">/ —</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Cappuccino</p></div>
+                <span class="dish-price">700 <span class="alt">/ —</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Vanilla</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Caramel</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mocha</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Caramel Macchiato</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Hazelnut</p></div>
+                <span class="dish-price">750 <span class="alt">/ 920</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Nutella</p></div>
+                <span class="dish-price">750 <span class="alt">/ 950</span></span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="menu-group">
+              <h3>Frappés</h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mocha</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Vanilla</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Hazelnut</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Oreo</p></div>
+                <span class="dish-price">950</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Pistachio</p></div>
+                <span class="dish-price">950</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Lotus</p></div>
+                <span class="dish-price">1,000</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Caramel</p></div>
+                <span class="dish-price">1,000</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Nutella</p></div>
+                <span class="dish-price">1,050</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-coolers" role="tabpanel" aria-labelledby="tab-coolers" tabindex="0" hidden>
+        <div class="menu-grid">
+          <div>
+            <div class="menu-group">
+              <h3>Shakes</h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Caramel</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mocha</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Vanilla</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Hazelnut</p></div>
+                <span class="dish-price">850</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Oreo</p></div>
+                <span class="dish-price">900</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Lotus</p></div>
+                <span class="dish-price">900</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Nutella</p></div>
+                <span class="dish-price">900</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="menu-group">
+              <h3>Mojito &amp; smoothie <span style="color:var(--ink-soft);font-weight:400;letter-spacing:0;text-transform:none;font-size:13px">— mojito / smoothie</span></h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Strawberry</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mango</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Kiwi</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Pineapple</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Green Apple</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Blueberry</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Peach</p></div>
+                <span class="dish-price">750 <span class="alt">/ 850</span></span>
+              </div>
+            </div>
+            <div class="menu-group">
+              <h3>Beverages</h3>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mineral water</p></div>
+                <span class="dish-price">200</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Soft drinks</p></div>
+                <span class="dish-price">350</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Fresh lime</p></div>
+                <span class="dish-price">450</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Piña colada</p></div>
+                <span class="dish-price">650</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Iced tea <span class="dish-desc" style="display:inline">— lemon or peach</span></p></div>
+                <span class="dish-price">650</span>
+              </div>
+              <div class="dish">
+                <div class="dish-main"><p class="dish-name">Mint lemonade</p></div>
+                <span class="dish-price">550</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--dark">The room</p>
+        <h2>Inside Maison</h2>
+        <p>Painted facades, real balconies, and a roof that lets the afternoon in.</p>
+      </div>
+      <div class="gallery">
+        <figure class="g-tall">
+          <img src="images/balcony.jpg" alt="A faux balcony with wrought-iron railings and trailing plants above the BUON APPETITO sign" loading="lazy">
+          <figcaption>Buon appetito</figcaption>
+        </figure>
+        <figure class="g-wide">
+          <img src="images/atrium.jpg" alt="The double-height atrium with globe chandeliers and the MAISON wall panel" loading="lazy">
+          <figcaption>The atrium</figcaption>
+        </figure>
+        <figure>
+          <img src="images/entrance.jpg" alt="The sage-green entrance door of Maison with gold lettering reading Cucina Italiana" loading="lazy">
+          <figcaption>The door</figcaption>
+        </figure>
+        <figure>
+          <img src="images/spread.jpg" alt="A table spread at Maison: club sandwich, parmesan chicken, grilled chicken with mash and creamy pasta" loading="lazy">
+          <figcaption>The table</figcaption>
+        </figure>
+        <figure>
+          <img src="images/pizza.jpg" alt="A stone-baked pizza with chicken, peppers and a glossy chilli sauce" loading="lazy">
+          <figcaption>From the oven</figcaption>
+        </figure>
+        <figure>
+          <img src="images/drink.jpg" alt="A bright green iced cooler in a textured glass" loading="lazy">
+          <figcaption>Something cold</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="reviews">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--dark">Guest book</p>
+        <h2>What people say</h2>
+        <p>4.6 out of 5 across 933 Google reviews.</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <span class="stars" aria-label="5 out of 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          </span>
+          <blockquote>“Had a very Italian vibe! The setup and ambiance were really nice, and the food was genuinely very good. The prices were also quite reasonable for the quality and experience. The staff were very cooperative, friendly, and attentive. Overall, a great place to enjoy good food with a lovely atmosphere. Definitely worth visiting!”</blockquote>
+          <div class="review-by">
+            <span class="avatar" aria-hidden="true">N</span>
+            <p>Nimrah Abid<span>2 months ago</span></p>
+          </div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="5 out of 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          </span>
+          <blockquote>“Their food was top notch I ordered Cajun pasta it was delicious but pepperoni pizza was chef kiss. Their service is a bit slow but ambiance and food were amazing and prices of food were decent and you can even pay online. I will definitely recommend this place and will go there again.”</blockquote>
+          <div class="review-by">
+            <span class="avatar" aria-hidden="true">A</span>
+            <p>Amna Babar<span>Local Guide · 2 weeks ago</span></p>
+          </div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="5 out of 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          </span>
+          <blockquote>“Everything was top notch. Perfect ambiance, amazing food and great customer service. Highly recommended.”</blockquote>
+          <div class="review-by">
+            <span class="avatar" aria-hidden="true">A</span>
+            <p>Aleena Faisal<span>2 weeks ago</span></p>
+          </div>
+        </article>
+      </div>
+      <div class="visitor-note">
+        <p class="quote-mark" aria-hidden="true">“</p>
+        <div>
+          <p>Absolutely loved this café! Great atmosphere, delicious food and drinks, friendly staff, and excellent service. Everything was fresh and beautifully presented. Definitely a place I'd love to visit again. Highly recommended!</p>
+          <small>Visitor update on the Google listing</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <p class="eyebrow eyebrow--dark">Visit</p>
+          <h2>Find us on Tipu Sultan Road</h2>
+          <p class="visit-intro">We are inside The Habit, in Karachi Memon Society — a short drive from P.E.C.H.S. Walk in, or call ahead for a table.</p>
+
+          <div class="info-block">
+            <h3>Address</h3>
+            <p>The Habit, Tipu Sultan Rd<br>
+            Karachi Memon Co-operative Housing Society<br>
+            Karachi Memon Society, Karachi 74000, Pakistan</p>
+            <p class="muted">Plus code: V38G+FR Karachi Memon Society, P.E.C.H.S.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Phone</h3>
+            <p><a href="tel:+923093769109">+92 309 3769109</a></p>
+          </div>
+
+          <div class="info-block">
+            <h3>Hours</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr class="today">
+                  <th scope="row">Every day <span class="today-badge">Today</span></th>
+                  <td>Closes 12:00 AM</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="muted" style="margin-top:10px">The listing shows the closing time only. Call ahead to confirm when the kitchen opens.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Service</h3>
+            <div class="services">
+              <span class="service">Dine-in</span>
+              <span class="service">Takeout</span>
+              <span class="service">Delivery</span>
+              <span class="service">Card &amp; online payment</span>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <a class="btn btn--dark" href="tel:+923093769109">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call to reserve
+            </a>
+            <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Maison+The+Habit+Tipu+Sultan+Road+Karachi" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Get directions
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="Map showing Maison at The Habit, Tipu Sultan Road, Karachi"
+            src="https://www.google.com/maps?q=Maison%20The%20Habit%20Tipu%20Sultan%20Road%20Karachi%20Memon%20Society&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <div class="map-foot">
+            <p>Karachi Memon Society, P.E.C.H.S. · Karachi</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+The+Habit+Tipu+Sultan+Road+Karachi" target="_blank" rel="noopener">
+              Open in Maps
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-name">Maison</span>
+        <p>An Italian kitchen and café on Tipu Sultan Road, Karachi. Pasta, pizza, dolci and coffee under a painted Italian street.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Find us</h4>
+        <p>The Habit, Tipu Sultan Rd<br>Karachi Memon Society<br>Karachi 74000, Pakistan</p>
+        <a href="tel:+923093769109">+92 309 3769109</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hours &amp; service</h4>
+        <p>Open daily · closes 12 AM</p>
+        <p>Dine-in · Takeout · Delivery</p>
+        <p>Rs 1,000–7,000 per person</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Maison, Karachi. All rights reserved.</p>
+      <p>Details from the restaurant's Google Maps listing.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Maison",
+  "description": "Italian-vibe restaurant and café at The Habit, Tipu Sultan Road, Karachi. Pasta, pizza, house desserts and coffee.",
+  "servesCuisine": ["Italian", "Cafe", "Continental"],
+  "priceRange": "Rs 1,000–7,000",
+  "telephone": "+92 309 3769109",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "The Habit, Tipu Sultan Road, Karachi Memon Co-operative Housing Society",
+    "addressLocality": "Karachi",
+    "addressRegion": "Sindh",
+    "postalCode": "74000",
+    "addressCountry": "PK"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "933",
+    "bestRating": "5"
+  },
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Maison menu"
+  },
+  "acceptsReservations": "True",
+  "image": "images/hero-interior.jpg"
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* mobile nav */
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("nav");
+  if (burger && nav) {
+    burger.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    nav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        nav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+        burger.setAttribute("aria-label", "Open menu");
+      }
+    });
+  }
+
+  /* tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+
+  function selectTab(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (p) {
+      p.hidden = p.id !== tab.getAttribute("aria-controls");
+    });
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { selectTab(tab); });
+    tab.addEventListener("keydown", function (e) {
+      var next = null;
+      if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+      else if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === "Home") next = tabs[0];
+      else if (e.key === "End") next = tabs[tabs.length - 1];
+      if (next) {
+        e.preventDefault();
+        selectTab(next);
+        next.focus();
+      }
+    });
+  });
+
+  /* footer year */
+  var y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
